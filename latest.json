@@ -1,0 +1,24 @@
+{
+  "version": "0.3.1",
+  "notes": "Book search with covers, a cozier look, a Home page, mood colors, a monthly budget, a grade calculator, a weekly review, and this Update button.",
+  "date": "2026-12-13T12:12:58.506Z",
+  "sha256": "6ae76e136c8ba4576d07b24ed058c622f0b797631b44459b1b6bcb5519cc8287",
+  "size": 110743226,
+  "parts": [
+    {
+      "path": "versions/0.3.1/LifePlanner.exe.part0",
+      "sha256": "4d61045aa49dcb6637eca31daf3d6a7bb5949adcae97008dc4efa8585e2ec44d",
+      "size": 47185920
+    },
+    {
+      "path": "versions/0.3.1/LifePlanner.exe.part1",
+      "sha256": "2ce9ea22f9c96edb7f0baa1c4f3cceb154df4117641a497af1aa5f579781f1f5",
+      "size": 47185920
+    },
+    {
+      "path": "versions/0.3.1/LifePlanner.exe.part2",
+      "sha256": "6cb3f80b099078fa11ccce70684ff550ad7e4064c4c0004315f572a0e3bf8d58",
+      "size": 16371386
+    }
+  ]
+}
