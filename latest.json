@@ -1,24 +1,24 @@
 {
-  "version": "0.4.0",
-  "notes": "New teal notebook icon, and an Import books button (Goodreads, StoryGraph, spreadsheets) that fills in covers and genres.",
-  "date": "2026-12-13T13:00:27.490Z",
-  "sha256": "98e49ce2c622703146d2748fccf347e220c91ac30aa6ee537cb9ff675e651cc8",
-  "size": 110744765,
+  "version": "0.5.0",
+  "notes": "Course page: click a course to see its info, major items and a lessons checklist. GPA calculator on the 5.0 and 4.0 scales.",
+  "date": "2026-12-16T09:42:13.802Z",
+  "sha256": "fed60d7f62ee9a7693e19b786cb5cca25be75eac3535393d5b369bcf3b21cc0e",
+  "size": 110750759,
   "parts": [
     {
-      "path": "versions/0.4.0/LifePlanner.exe.part0",
-      "sha256": "f04e0a9cc35842911d6f62d3854ce06783061c7d1902809addd61e1851fb97fb",
+      "path": "versions/0.5.0/LifePlanner.exe.part0",
+      "sha256": "43056e77863f6a7cfe7e737634d15fa59fa32c40d02017f99cde4d7917edf5c6",
       "size": 47185920
     },
     {
-      "path": "versions/0.4.0/LifePlanner.exe.part1",
-      "sha256": "da32beb591dabd1bd09f40637236ddc22dbd228dc58293948b7eee990a1c6927",
+      "path": "versions/0.5.0/LifePlanner.exe.part1",
+      "sha256": "e41168fa6f9ee75d0e3c0904c9670cb19144286f993c7f9963d029c3031fd548",
       "size": 47185920
     },
     {
-      "path": "versions/0.4.0/LifePlanner.exe.part2",
-      "sha256": "cc4312b40dce96b6fc831395c93ab3477f2fa03de067e5a0f8490a741a4fafc2",
-      "size": 16372925
+      "path": "versions/0.5.0/LifePlanner.exe.part2",
+      "sha256": "8e526b01cdef2d5741efe03ccd5aba89bec1e41d384625a6b4bca9e87777b3d0",
+      "size": 16378919
     }
   ]
 }
