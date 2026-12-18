@@ -1,24 +1,24 @@
 {
-  "version": "0.6.0",
-  "notes": "Degree plan: load your major plan, see what's done, in progress and left, and the maximum GPA by end of year 3 and graduation. Projects: statuses, Ideas inbox, milestones, next action, project page, weekly work sessions on the calendar.",
-  "date": "2026-12-18T16:21:54.987Z",
-  "sha256": "18032f952a6ee5e249912aecf043c1b7fd6d6cb7b61865c1cb0c14d5588cf168",
-  "size": 120157847,
+  "version": "0.6.1",
+  "notes": "Degree plan: pick the grade you got for each course and see your GPA from them. Adding the semester you're in puts the courses in your current Study semester.",
+  "date": "2026-12-18T16:54:30.993Z",
+  "sha256": "0c25ed66e7b4328a27d7b7d1f75c2f145443213d45a30a1789b3d1b08a77830c",
+  "size": 120159383,
   "parts": [
     {
-      "path": "versions/0.6.0/LifePlanner.exe.part0",
-      "sha256": "8e94f17a38b56ca69a01b24be5acd4a3dfcfc3d8d81e63889d5b40db69c13438",
+      "path": "versions/0.6.1/LifePlanner.exe.part0",
+      "sha256": "00aeea66e9e6f17524d384dd62e866ed2436f8d65e450c8810108ef8bdbea6eb",
       "size": 47185920
     },
     {
-      "path": "versions/0.6.0/LifePlanner.exe.part1",
-      "sha256": "753534ad7a2e9625eba735015fd208bb87d6b0d0f47e93ff942b0b40cc53d6e4",
+      "path": "versions/0.6.1/LifePlanner.exe.part1",
+      "sha256": "d66234705306fac4513bb33cb1d2ecd2c619ac5b28ac37d6d45ece737a29636a",
       "size": 47185920
     },
     {
-      "path": "versions/0.6.0/LifePlanner.exe.part2",
-      "sha256": "42461a0e765ad078be6e38bd507486a63b71192a5ff2f4398705a85d84560b88",
-      "size": 25786007
+      "path": "versions/0.6.1/LifePlanner.exe.part2",
+      "sha256": "5c397e285be82bdd0091bb410c2df23049d8ff1123cc9fc57c3cc67d30a5563f",
+      "size": 25787543
     }
   ]
 }
