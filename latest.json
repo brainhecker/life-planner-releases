@@ -1,24 +1,24 @@
 {
-  "version": "0.5.2",
-  "notes": "Much better syllabus reading: grading tables (also sideways), schedule tables, Week headings, chapter lists, numbered and counted items, Major exams. Exams with no date are marked TBD.",
-  "date": "2026-12-17T15:50:27.824Z",
-  "sha256": "e5ca103c307ff4328444474b27accac13c30506605e8db716d2aa6e1c9f6d175",
-  "size": 120148119,
+  "version": "0.6.0",
+  "notes": "Degree plan: load your major plan, see what's done, in progress and left, and the maximum GPA by end of year 3 and graduation. Projects: statuses, Ideas inbox, milestones, next action, project page, weekly work sessions on the calendar.",
+  "date": "2026-12-18T16:21:54.987Z",
+  "sha256": "18032f952a6ee5e249912aecf043c1b7fd6d6cb7b61865c1cb0c14d5588cf168",
+  "size": 120157847,
   "parts": [
     {
-      "path": "versions/0.5.2/LifePlanner.exe.part0",
-      "sha256": "0f0094463aa494d535db55a3f6359403707c16b85b285b06a980fae9479a0896",
+      "path": "versions/0.6.0/LifePlanner.exe.part0",
+      "sha256": "8e94f17a38b56ca69a01b24be5acd4a3dfcfc3d8d81e63889d5b40db69c13438",
       "size": 47185920
     },
     {
-      "path": "versions/0.5.2/LifePlanner.exe.part1",
-      "sha256": "cd96fce2586f91958e325d37ce3d9541a40cc957bb9629fab35de05272ad2be8",
+      "path": "versions/0.6.0/LifePlanner.exe.part1",
+      "sha256": "753534ad7a2e9625eba735015fd208bb87d6b0d0f47e93ff942b0b40cc53d6e4",
       "size": 47185920
     },
     {
-      "path": "versions/0.5.2/LifePlanner.exe.part2",
-      "sha256": "7a516c020f079c89adf1bc25cd7e27d660a20fe8afac3546314b7e01e49fcca6",
-      "size": 25776279
+      "path": "versions/0.6.0/LifePlanner.exe.part2",
+      "sha256": "42461a0e765ad078be6e38bd507486a63b71192a5ff2f4398705a85d84560b88",
+      "size": 25786007
     }
   ]
 }
